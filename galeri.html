@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Galeri Kenangan</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(135deg, #ffb6c1, #ffe6f2);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+
+    h1 {
+      text-align: center;
+      color: #e63946;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px #fff;
+      font-size: 2.5em;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+      align-items: start;
+    }
+
+    .column {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .photo {
+      background: white;
+      border: 4px solid pink;
+      border-radius: 12px;
+      padding: 8px;
+      text-align: center;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .photo:hover {
+      transform: scale(1.05);
+    }
+
+    .photo img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .caption {
+      margin-top: 8px;
+      font-size: 0.9em;
+      color: #444;
+      font-weight: bold;
+    }
+
+    /* Tombol Next */
+    .nav {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .nav a {
+      background: #ff4d6d;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .nav a:hover {
+      background: #e63946;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎀 Galeri Kenangan Kita 🎀</h1>
+  <div class="gallery">
+    <!-- Kolom kiri -->
+    <div class="column">
+      <div class="photo">
+        <img src="images/WhatsApp Image 2025-09-20 at 18.31.28.jpeg" alt="Kenangan 1">
+      </div>
+      <div class="photo">
+        <img src="images/WhatsApp Image 2025-09-20 at 18.31.29.jpeg" alt="Kenangan 2">
+      </div>
+    </div>
+
+    <!-- Kolom tengah -->
+    <div class="column">
+      <div class="photo">
+        <img src="images/WhatsApp Image 2025-09-20 at 18.31.31.jpeg" alt="Kenangan 3">
+      </div>
+      <div class="photo">
+        <img src="images/WhatsApp Image 2025-09-20 at 18.31.34.jpeg" alt="Kenangan 4">
+      </div>
+      <div class="photo">
+        <img src="images/WhatsApp Image 2025-09-20 at 18.31.35.jpeg" alt="Kenangan 5">
+      </div>
+    </div>
+
+    <!-- Kolom kanan -->
+    <div class="column">
+      <div class="photo">
+        <img src="images/WhatsApp Image 2025-09-20 at 18.31.36.jpeg" alt="Kenangan 6">
+      </div>
+      <div class="photo">
+        <img src="images/WhatsApp Image 2025-09-20 at 18.31.38.jpeg" alt="Kenangan 7">
+      </div>
+      <div class="photo">
+        <img src="images/WhatsApp Image 2025-09-22 at 19.48.13 (1).jpeg" alt="Kenangan 7">
+      </div>
+    </div>
+  </div>
+
+  <!-- Tombol lanjut -->
+  <div class="nav">
+    <a href="ucapan.html">Lanjut ke Ucapan 💌</a>
+  </div>
+</body>
+</html>
